@@ -23,7 +23,7 @@ function Await($t, $ty) { ($g.MakeGenericMethod($ty).Invoke($null, @($t))).GetAw
 # browsers, video calls, etc. publish SMTC too — the whitelist keeps that media junk off the
 # display. When NONE of them is playing AND -ShowWindowTitle was passed, the glass falls back
 # to the active window title (Get-Foreground below) — so SMTC music always wins over it.
-$allow = @('Spotify', 'foobar2000', 'iTunes', 'PowerShell', 'WindowsTerminal', 'spotatui')
+$allow = @('Spotify', 'foobar2000', 'iTunes', 'PowerShell', 'WindowsTerminal', 'spotatui', 'Mystify')
 function Allowed($id) { foreach ($a in $allow) { if ($id -like "*$a*") { return $true } } return $false }
 
 # Classic iTunes for Windows does NOT publish SMTC (it grabs the keyboard media keys itself),
